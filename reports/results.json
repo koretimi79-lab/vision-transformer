@@ -1,0 +1,199 @@
+{
+  "model": {
+    "test_images": 10000,
+    "test_accuracy": 0.8277,
+    "plus_or_minus": 0.0074,
+    "top_2_accuracy": 0.9294,
+    "accuracy_by_class": {
+      "airplane": 0.867,
+      "automobile": 0.894,
+      "bird": 0.78,
+      "cat": 0.679,
+      "deer": 0.797,
+      "dog": 0.743,
+      "frog": 0.881,
+      "horse": 0.855,
+      "ship": 0.905,
+      "truck": 0.876
+    },
+    "most_common_mistakes": [
+      {
+        "photo_of": "dog",
+        "called": "cat",
+        "times": 151
+      },
+      {
+        "photo_of": "cat",
+        "called": "dog",
+        "times": 128
+      },
+      {
+        "photo_of": "deer",
+        "called": "bird",
+        "times": 56
+      },
+      {
+        "photo_of": "automobile",
+        "called": "truck",
+        "times": 54
+      },
+      {
+        "photo_of": "bird",
+        "called": "deer",
+        "times": 54
+      }
+    ],
+    "confusion": [
+      [
+        867,
+        15,
+        25,
+        12,
+        9,
+        5,
+        8,
+        7,
+        39,
+        13
+      ],
+      [
+        17,
+        894,
+        2,
+        9,
+        2,
+        3,
+        3,
+        2,
+        14,
+        54
+      ],
+      [
+        43,
+        1,
+        780,
+        40,
+        54,
+        25,
+        40,
+        13,
+        2,
+        2
+      ],
+      [
+        18,
+        4,
+        52,
+        679,
+        36,
+        128,
+        47,
+        17,
+        14,
+        5
+      ],
+      [
+        6,
+        1,
+        56,
+        38,
+        797,
+        21,
+        36,
+        40,
+        5,
+        0
+      ],
+      [
+        10,
+        2,
+        27,
+        151,
+        25,
+        743,
+        13,
+        24,
+        5,
+        0
+      ],
+      [
+        8,
+        2,
+        29,
+        43,
+        17,
+        10,
+        881,
+        6,
+        3,
+        1
+      ],
+      [
+        15,
+        2,
+        16,
+        24,
+        42,
+        34,
+        4,
+        855,
+        4,
+        4
+      ],
+      [
+        47,
+        12,
+        10,
+        8,
+        2,
+        1,
+        2,
+        1,
+        905,
+        12
+      ],
+      [
+        27,
+        48,
+        6,
+        9,
+        1,
+        2,
+        5,
+        1,
+        25,
+        876
+      ]
+    ]
+  },
+  "comparison_runs": {
+    "short-full": {
+      "parameters": 1806538,
+      "epochs": 15,
+      "train_accuracy": 0.6968,
+      "validation_accuracy": 0.6802,
+      "minutes": 12.32
+    },
+    "short-cnn": {
+      "parameters": 1739210,
+      "epochs": 15,
+      "train_accuracy": 0.9342,
+      "validation_accuracy": 0.8964,
+      "minutes": 9.49
+    },
+    "short-no-augmentation": {
+      "parameters": 1806538,
+      "epochs": 15,
+      "train_accuracy": 0.876,
+      "validation_accuracy": 0.6824,
+      "minutes": 12.23
+    },
+    "short-no-positions": {
+      "parameters": 1794058,
+      "epochs": 15,
+      "train_accuracy": 0.6332,
+      "validation_accuracy": 0.6172,
+      "minutes": 11.91
+    }
+  }
+}

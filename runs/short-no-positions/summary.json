@@ -1,0 +1,24 @@
+{
+  "name": "short-no-positions",
+  "parameters": 1794058,
+  "epochs": 15,
+  "train_accuracy": 0.6332,
+  "validation_accuracy": 0.6172,
+  "minutes": 11.91,
+  "device": "cpu",
+  "machine": "Linux x86_64, 4 threads",
+  "settings": {
+    "name": "short-no-positions",
+    "epochs": 15,
+    "batch_size": 256,
+    "lr": 0.001,
+    "weight_decay": 0.05,
+    "seed": 0,
+    "device": null,
+    "bf16": true,
+    "limit": null,
+    "no_augmentation": false,
+    "no_positions": true,
+    "cnn": false
+  }
+}

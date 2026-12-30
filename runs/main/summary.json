@@ -1,0 +1,24 @@
+{
+  "name": "main",
+  "parameters": 1806538,
+  "epochs": 60,
+  "train_accuracy": 0.9254,
+  "validation_accuracy": 0.8272,
+  "minutes": 53.19,
+  "device": "cpu",
+  "machine": "Linux x86_64, 4 threads",
+  "settings": {
+    "name": "main",
+    "epochs": 60,
+    "batch_size": 256,
+    "lr": 0.001,
+    "weight_decay": 0.05,
+    "seed": 0,
+    "device": null,
+    "bf16": true,
+    "limit": null,
+    "no_augmentation": false,
+    "no_positions": false,
+    "cnn": false
+  }
+}
